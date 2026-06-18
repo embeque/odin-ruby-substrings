@@ -7,3 +7,4 @@ Look for how to turn strings into arrays and arrays into strings.`
 
 
 ### Implementation Details  
+using built-in split and include? methods to search for words in words
